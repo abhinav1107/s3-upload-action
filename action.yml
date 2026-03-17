@@ -1,0 +1,30 @@
+name: "S3 Upload Action"
+description: "A GitHub Action for uploading and syncing files to Amazon S3."
+
+inputs:
+  bucket:
+    description: "The name of the S3 bucket to upload to."
+    required: true
+  source:
+    description: "The local file or directory to upload."
+    required: true
+  destination:
+    description: "The destination path in the S3 bucket (optional)."
+    required: false
+  aws_access_key_id:
+    description: "AWS Access Key ID (optional if using IAM roles)."
+    required: false
+  aws_secret_access_key:
+    description: "AWS Secret Access Key (optional if using IAM roles)."
+  aws_region:
+    description: "AWS Region (optional, defaults to us-east-1)."
+    required: false
+    default: "us-east-1"
+
+outputs:
+  message:
+    description: "Result message from the action"
+
+runs:
+  using: "node24"
+  main: "src/index.js"

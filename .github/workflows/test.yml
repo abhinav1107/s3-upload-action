@@ -1,0 +1,23 @@
+name: test-local-action
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Run local action
+        id: s3test
+        uses: ./
+        with:
+          source: README.md
+          bucket: a-demo-non-existent-bucket
+
+      - name: Show output
+        run: |
+          echo "Action output: ${{ steps.s3test.outputs.message }}"

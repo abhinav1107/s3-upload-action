@@ -1,0 +1,26 @@
+{
+  "name": "s3-upload-action",
+  "version": "0.1.0",
+  "description": "A GitHub Action for uploading and syncing files to Amazon S3.",
+  "main": "src/index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/abhinav1107/s3-upload-action.git"
+  },
+  "keywords": [
+    "github-action",
+    "s3",
+    "aws"
+  ],
+  "author": "Abhinav Kumar",
+  "license": "MIT",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/abhinav1107/s3-upload-action/issues"
+  },
+  "homepage": "https://github.com/abhinav1107/s3-upload-action#readme",
+  "dependencies": {
+    "@actions/core": "^3.0.0"
+  }
+}
