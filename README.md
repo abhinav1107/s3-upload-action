@@ -1,2 +1,5 @@
 # s3-upload-action
-GitHub Action for uploading and syncing files to Amazon S3
+A GitHub Action for uploading and syncing files to Amazon S3.
+
+## Status
+Work in progress
